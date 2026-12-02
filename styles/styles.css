@@ -87,11 +87,11 @@ main{
 
 .card1{
     background-color:#f79448;
-    padding: 1rem;
+    padding: 2rem;
     border-radius: 5px;
     border-top: 2px;
     border: 2px solid #000354;
-    margin-bottom: 1rem;
+    margin-bottom: .5rem;
     line-height: 1.5;
   
    
@@ -106,7 +106,7 @@ h2{
 
 h3{
     font-size: 1.25rem;
-    margin-bottom: 2rem;
+    margin-bottom: 1rem;
     text-decoration: underline;
 }
 
@@ -210,8 +210,8 @@ body {
 .navbar {
     background-color: var(--secondary-color);
     color: white;
-    
-    border-radius: 8px;
+    border-radius: 7px;
+
 }
 
 .nav-title {
@@ -316,7 +316,7 @@ h1 {
 h2 {
     font-size: 150%;
     color: var(--secondary-color);
-    margin-top: 0;
+    margin-top: 5px;
     padding-bottom: 0.5em;
 }
 
